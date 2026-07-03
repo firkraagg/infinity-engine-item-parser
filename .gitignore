@@ -1,3 +1,7 @@
 .idea/
-output/
-raw_data/
+
+output/*
+!output/.gitkeep
+
+raw_data/*
+!raw_data/.gitkeep
