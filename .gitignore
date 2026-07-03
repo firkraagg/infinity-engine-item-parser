@@ -5,3 +5,4 @@ output/*
 
 raw_data/*
 !raw_data/.gitkeep
+!raw_data/game_items/.gitkeep
